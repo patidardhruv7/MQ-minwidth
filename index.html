@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Page</title>
+  <style>
+    
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      background: black;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .container {
+      padding: 10px;
+    }
+
+    .card {
+      background: #f4f4f4;
+      margin: 10px 0;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    /* Tablet */
+    @media (min-width: 768px) {
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .card {
+        width: 48%;
+      }
+    }
+
+    /* Laptop  */
+    @media (min-width: 1024px) {
+      .card {
+        width: 30%;
+      }
+    }
+
+    /*Desktop  */
+    @media (min-width: 1280px) {
+      .container {
+        max-width: 1200px;
+        margin: auto;
+      }
+
+      .card {
+        width: 23%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <h2>My Responsive Project</h2>
+  </div>
+
+  <div class="container">
+    <div class="card">Card 1</div>
+    <div class="card">Card 2</div>
+    <div class="card">Card 3</div>
+    <div class="card">Card 4</div>
+  </div>
+
+</body>
+</html>
